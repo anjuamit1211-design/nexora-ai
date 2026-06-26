@@ -1,0 +1,33 @@
+# AI Customer Support Landing Page
+
+A Next.js landing page for an AI customer support automation platform.
+
+## Getting Started
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Tech Stack
+
+- [Next.js 14](https://nextjs.org/) - React framework
+- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS
+- [Framer Motion](https://www.framer.com/motion/) - Animations
+- TypeScript
+
+## Build for Production
+
+```bash
+npm run build
+npm start
+```
